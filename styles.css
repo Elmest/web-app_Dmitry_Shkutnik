@@ -313,7 +313,7 @@ a { color: inherit; }
 
 .content-section p,
 .process-list,
-.contacts dd { color: var(--text-2); }
+.footer-contacts dd { color: var(--text-2); }
 
 .card p {
   color: var(--text-2);
@@ -413,16 +413,45 @@ svg { filter: drop-shadow(0 0 .2rem color-mix(in srgb, currentColor 45%, transpa
   padding-inline-start: 1.15rem;
 }
 
-.process-list strong,
-.contacts dt { color: var(--text); }
+.process-list strong { color: var(--text); }
 
-.contacts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .75rem 2.5rem;
+.site-footer {
+  background: var(--bg-deep);
+  padding-block: clamp(2rem, 3.2vw, 4rem);
 }
 
-.contacts dt { font-weight: 700; }
+.footer-row,
+.footer-row h2 {
+  display: flex;
+  align-items: center;
+}
+
+.footer-row {
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.footer-row h2 {
+  gap: 1rem;
+  font-size: clamp(1.5rem, 2.4vw, 2.75rem);
+}
+
+.footer-contacts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem clamp(1rem, 3vw, 4rem);
+  max-width: 52rem;
+}
+
+.footer-contacts dt { font-size: clamp(1.1rem, 1.6vw, 2rem); }
+.footer-contacts dd { font-size: .875rem; }
+
+.footer-credit {
+  margin-top: clamp(1.5rem, 2.4vw, 3rem);
+  border-top: 1px solid var(--muted);
+  padding-top: 1rem;
+  color: var(--text-2);
+}
 
 @media (44rem < width <= 68rem) {
   .hero {
@@ -447,10 +476,12 @@ svg { filter: drop-shadow(0 0 .2rem color-mix(in srgb, currentColor 45%, transpa
 
   .menu { justify-content: flex-start; }
 
-  .contacts {
+  .footer-row {
     align-items: flex-start;
     flex-direction: column;
   }
+
+  .footer-contacts { grid-template-columns: 1fr; }
 
   .hero {
     background:
