@@ -424,6 +424,13 @@ svg { filter: drop-shadow(0 0 .2rem color-mix(in srgb, currentColor 45%, transpa
 
 .contacts dt { font-weight: 700; }
 
+@media (44rem < width <= 68rem) {
+  .hero {
+    background-position: center, center, 40% top;
+    background-size: auto, auto, cover;
+  }
+}
+
 @media (max-width: 62rem) {
   #about { grid-template-columns: 1fr; }
   .about-metrics { border: 0; padding: 0; }
@@ -447,11 +454,11 @@ svg { filter: drop-shadow(0 0 .2rem color-mix(in srgb, currentColor 45%, transpa
 
   .hero {
     background:
-      linear-gradient(180deg, transparent max(12rem, 40vw), var(--bg) max(15rem, 48vw)),
-      var(--bg) url("./assets/hero-mobile.webp") right top / max(100%, 30rem) auto no-repeat;
+      linear-gradient(180deg, transparent max(8rem, 32vw), var(--bg) max(12rem, 46vw)),
+      var(--bg) url("./assets/hero-mobile.webp") right top -.75rem / max(118%, 26rem) auto no-repeat;
   }
 
-  .hero-layout { min-height: 0; padding-block: max(15rem, 48vw) 3.25rem; }
+  .hero-layout { min-height: 0; padding-block: max(9.5rem, 39vw) 3.25rem; }
 
   .hero-copy { width: 100%; }
 
